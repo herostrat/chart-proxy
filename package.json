@@ -1,0 +1,47 @@
+{
+  "name": "@signalk/data-proxy",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "description": "SignalK plugin that proxies tileserver charts as chart resources",
+  "keywords": [
+    "signalk-node-server-plugin",
+    "signalk-category-utility"
+  ],
+  "license": "MIT",
+  "author": "Sebastian Englbrecht",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/herostrat/chart-proxy.git"
+  },
+  "bugs": {
+    "url": "https://github.com/herostrat/chart-proxy/issues"
+  },
+  "homepage": "https://github.com/herostrat/chart-proxy#readme",
+  "files": [
+    "dist/**/*",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@typescript-eslint/eslint-plugin": "^6.20.0",
+    "@typescript-eslint/parser": "^6.20.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  }
+}

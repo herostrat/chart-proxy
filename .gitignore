@@ -1,0 +1,8 @@
+# Package installs
+node_modules/
+
+# Build/cache artifacts
+.cache/
+*.tsbuildinfo
+dist/
+*.log
